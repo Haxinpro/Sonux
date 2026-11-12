@@ -28,3 +28,7 @@ third_party/spatial/runtime/*
 # Internal audit findings - local only, never committed
 technical_debt.md
 PROJECT_STATUS.md
+
+# Claude Code: local approvals (may contain typed commands) and agent worktrees
+.claude/settings.local.json
+.claude/worktrees/
