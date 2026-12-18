@@ -6,7 +6,7 @@ This file summarizes user-visible changes in each Sonux release.
 
 ### Build
 
-- Moved the Node.js build baseline from 24.21.0 to 24.22.1, the 21/10/2026
+- Moved the Node.js build baseline from 24.21.0 to 24.24.0, the 09/12/2026
   Node.js security release. Node.js only runs while building and testing
   Sonux; the installed application does not contain it.
 
